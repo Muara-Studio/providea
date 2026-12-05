@@ -119,7 +119,7 @@
         e_wa: 'Nomor WhatsApp belum benar. Contoh: 0812 3456 7890.', e_topic: 'Pilih minimal satu topik.',
         sumHint: 'Pilih tanggal dan jam untuk melihat ringkasan.',
         sumIn: 'Waktu Jakarta (WIB) dan Melbourne', next: 'Berikutnya',
-        okCal: 'Undangan terbuka di tab baru. Simpan acaranya agar hello@providea.com ikut diundang.',
+        okCal: 'Undangan terbuka di tab baru. Simpan acaranya agar hello@providea.com.au ikut diundang.',
         okWa: 'WhatsApp terbuka di tab baru. Kirim pesannya untuk mengonfirmasi jadwal.',
         blocked: 'Tab baru tidak terbuka. Izinkan pop-up untuk website ini, lalu coba lagi.',
         fix: 'Lengkapi isian yang ditandai.',
@@ -135,7 +135,7 @@
         e_wa: 'Check your WhatsApp number. Example: +62 812 3456 7890.', e_topic: 'Choose at least one topic.',
         sumHint: 'Choose a date and time to see the summary.',
         sumIn: 'Jakarta (WIB) and Melbourne time', next: 'Next',
-        okCal: 'The invite opened in a new tab. Save the event so hello@providea.com is invited too.',
+        okCal: 'The invite opened in a new tab. Save the event so hello@providea.com.au is invited too.',
         okWa: 'WhatsApp opened in a new tab. Send the message to confirm the time.',
         blocked: 'The new tab did not open. Allow pop-ups for this site, then try again.',
         fix: 'Complete the highlighted fields.',
@@ -277,7 +277,7 @@
         + '&text=' + encodeURIComponent(T[L()].title(d.biz))
         + '&dates=' + stamp(start) + '/' + stamp(start + MEET)
         + '&details=' + encodeURIComponent(T[L()].det(d))
-        + '&add=hello@providea.com';
+        + '&add=hello@providea.com.au';
     };
     const waUrl = () => {
       let n = '';
